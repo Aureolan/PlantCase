@@ -1,0 +1,458 @@
+fileFormatVersion: 2
+guid: dc131a73774dd644fa696aef284c6b14
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: potsandplants_0
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 2916
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1cdf34dae83bd744ae97c7965cfdcc1
+      internalID: 160013722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potsandplants_1
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 2699
+        width: 436
+        height: 301
+      alignment: 9
+      pivot: {x: 0.4836118, y: 0.084574856}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19848848e57f4d441822da983cd3be1f
+      internalID: -635055955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potsandplants_2
+      rect:
+        serializedVersion: 2
+        x: 2365
+        y: 2502
+        width: 230
+        height: 498
+      alignment: 9
+      pivot: {x: 0.42233676, y: 0.06955703}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3163645075d162d4182b7667c83850d5
+      internalID: -789946463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potsandplants_3
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 2185
+        width: 359
+        height: 543
+      alignment: 9
+      pivot: {x: 0.43033832, y: 0.059170157}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf9958861a6ac804f8bdf5831c543e0a
+      internalID: 2036719887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potsandplants_4
+      rect:
+        serializedVersion: 2
+        x: 2738
+        y: 2609
+        width: 254
+        height: 391
+      alignment: 9
+      pivot: {x: 0.4718748, y: 0.07968787}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d9b83a8d35cd414ca2564151a870031
+      internalID: 620789239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potsandplants_5
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 1813
+        width: 460
+        height: 783
+      alignment: 9
+      pivot: {x: 0.391266, y: 0.039154325}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58a0c562838b0844795808f2d4467cb9
+      internalID: -1532297273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potsandplants_6
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 2228
+        width: 251
+        height: 517
+      alignment: 9
+      pivot: {x: 0.42883155, y: 0.009358566}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af01287cab2820e49b5221148ee4e2a2
+      internalID: 21868277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potsandplants_7
+      rect:
+        serializedVersion: 2
+        x: 2364
+        y: 1691
+        width: 301
+        height: 631
+      alignment: 9
+      pivot: {x: 0.5830865, y: 0.05836644}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5404297214157b74bae927bbe879d613
+      internalID: 1856072929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potsandplants_8
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 889
+        width: 487
+        height: 848
+      alignment: 9
+      pivot: {x: 0.36794975, y: 0.02392067}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f2176ee03c6acf4398907c3edd01461
+      internalID: -1162979644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potsandplants_9
+      rect:
+        serializedVersion: 2
+        x: 1549
+        y: 1532
+        width: 442
+        height: 572
+      alignment: 9
+      pivot: {x: 0.42725328, y: 0.037797406}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b888b0660d23ba418c39ea5be9c27d9
+      internalID: 1555118285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potsandplants_10
+      rect:
+        serializedVersion: 2
+        x: 2336
+        y: 934
+        width: 378
+        height: 680
+      alignment: 9
+      pivot: {x: 0.64177465, y: 0.06391996}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13ebf57e93d333c4f8e4299c203d5dd3
+      internalID: 1559162045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potsandplants_11
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 877
+        width: 474
+        height: 577
+      alignment: 9
+      pivot: {x: 0.4020146, y: 0.023227103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5408bf36dc752741aafc2801c028f90
+      internalID: -1110964170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potsandplants_12
+      rect:
+        serializedVersion: 2
+        x: 2358
+        y: 42
+        width: 433
+        height: 846
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2298b37c893dce04fada29183d6f003c
+      internalID: -1607198398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potsandplants_13
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 80
+        width: 739
+        height: 738
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54c3ae13e7881754ba706568e01798d4
+      internalID: -2021160586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potsandplants_14
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 58
+        width: 718
+        height: 722
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bd8e30bfb7cbed46a7e1f998f4b7ac3
+      internalID: 1208932435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      potsandplants_0: 160013722
+      potsandplants_1: -635055955
+      potsandplants_10: 1559162045
+      potsandplants_11: -1110964170
+      potsandplants_12: -1607198398
+      potsandplants_13: -2021160586
+      potsandplants_14: 1208932435
+      potsandplants_15: -1136370776
+      potsandplants_2: -789946463
+      potsandplants_3: 2036719887
+      potsandplants_4: 620789239
+      potsandplants_5: -1532297273
+      potsandplants_6: 21868277
+      potsandplants_7: 1856072929
+      potsandplants_8: -1162979644
+      potsandplants_9: 1555118285
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
